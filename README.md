@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582/vivekanope123/snooze-negotiations/rank.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582)
 [![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582/vivekanope123/snooze-negotiations/reward.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582)
 
-The funniest one-line excuse for hitting snooze one more time. The entry text, 72 of at most 120 characters:
+The funniest one-line excuse for hitting snooze one more time. The entry text, 107 of at most 120 characters:
 
-> The alarm and I are in negotiations, and nine minutes is my final offer.
+> The alarm and I are in negotiations; nine more minutes is my final offer, and we both know I will renew it.
 
 ## How it was chosen
 

@@ -15,7 +15,7 @@ SHORTLIST = [
     ('I hit snooze to protect the morning from my personality.', 4, 4, 3),
 ]
 
-TEXT = 'The alarm and I are in negotiations, and nine minutes is my final offer.'
+TEXT = 'The alarm and I are in negotiations; nine more minutes is my final offer, and we both know I will renew it.'
 
 
 def emit():
